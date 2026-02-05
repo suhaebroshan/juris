@@ -1,0 +1,7 @@
+{
+  "name": "Juris",
+  "description": "An elite AI legal assistant for Indian law, designed to act as a serious professional tool for lawyers. Features document translation, drafting, legal research, and mock arguments with RAG capabilities.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
